@@ -47,6 +47,18 @@ artifacts:
   capabilities/amazon-gamelift-capability-edges.yml:
     method: unknown
     evidence: no authorship recorded
+  certification/observations-2026-11-11.jsonl:
+    method: unknown
+    evidence: no authorship recorded
+  certification/status.yml:
+    method: unknown
+    evidence: no authorship recorded
+  changelog/amazon-gamelift-changelog.yml:
+    method: searched
+    evidence: declared in the artifact
+  cli/amazon-gamelift-cli.yml:
+    method: searched
+    evidence: declared in the artifact
   collections/amazon-gamelift-x-amz-target-gamelift-acceptmatch-api.opencollection.json:
     method: unknown
     evidence: no authorship recorded
@@ -671,6 +683,21 @@ artifacts:
   collections/amazon-gamelift-x-amz-target-gamelift-validatematchmakingruleset-api.postman_collection.json:
     method: unknown
     evidence: no authorship recorded
+  compliance/amazon-gamelift-compliance.yml:
+    method: harvested
+    evidence: declared in the artifact
+  conformance/amazon-gamelift-conformance.yml:
+    method: derived
+    evidence: declared in the artifact
+  conventions/amazon-gamelift-conventions.yml:
+    method: derived
+    evidence: declared in the artifact
+  data-model/amazon-gamelift-data-model.yml:
+    method: derived
+    evidence: declared in the artifact
+  errors/amazon-gamelift-problem-types.yml:
+    method: searched
+    evidence: declared in the artifact
   examples/gamelift-accept-match-input-example.json:
     method: unknown
     evidence: no authorship recorded
@@ -2093,6 +2120,9 @@ artifacts:
   front-door-ai/2026-09-17.yml:
     method: unknown
     evidence: no authorship recorded
+  hosts/amazon-gamelift-hosts.yml:
+    method: derived
+    evidence: declared in the artifact
   integrations/_index.yml:
     method: generated
     evidence: carries an API Evangelist house phrase
@@ -2100,6 +2130,150 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-ld/amazon-gamelift-context.jsonld:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-gamelift-create-application-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-gamelift-create-application-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-gamelift-create-container-fleet-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-gamelift-create-container-group-definition-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-gamelift-create-fleet-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-gamelift-create-game-server-group-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-gamelift-create-game-session-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-gamelift-create-matchmaking-configuration-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-gamelift-create-stream-group-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-gamelift-create-stream-group-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-gamelift-create-stream-session-connection-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-gamelift-create-stream-url-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-gamelift-create-stream-url-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-gamelift-delete-container-fleet-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-gamelift-delete-container-group-definition-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-gamelift-describe-container-fleet-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-gamelift-describe-container-group-definition-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-gamelift-describe-container-group-port-mappings-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-gamelift-describe-container-group-port-mappings-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-gamelift-describe-ec2-instance-limits-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-gamelift-export-stream-session-files-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-gamelift-get-application-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-gamelift-get-stream-group-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-gamelift-get-stream-session-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-gamelift-get-stream-session-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-gamelift-get-stream-url-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-gamelift-get-stream-url-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-gamelift-list-applications-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-gamelift-list-container-fleets-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-gamelift-list-container-fleets-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-gamelift-list-container-group-definitions-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-gamelift-list-container-group-definitions-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-gamelift-list-stream-groups-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-gamelift-list-stream-sessions-by-account-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-gamelift-list-stream-sessions-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-gamelift-list-stream-urls-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-gamelift-list-stream-urls-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-gamelift-revoke-stream-url-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-gamelift-start-stream-session-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-gamelift-start-stream-session-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-gamelift-terminate-game-session-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-gamelift-update-application-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-gamelift-update-application-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-gamelift-update-container-fleet-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-gamelift-update-container-group-definition-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-gamelift-update-matchmaking-configuration-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-gamelift-update-stream-group-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-gamelift-update-stream-group-output-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/gamelift-accept-match-input-schema.json:
@@ -4937,7 +5111,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -5006,11 +5180,25 @@ artifacts:
   kin/score-2026-11-02T082323.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  openapi/_original/amazon-gamelift-openapi.yaml:
-    method: harvested
-    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
-      to the provider's source is unverified
+  kin/score-2026-11-06T143934.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  lifecycle/amazon-gamelift-lifecycle.yml:
+    method: searched
+    evidence: declared in the artifact
+  llms/amazon-gamelift-llms-provenance.yml:
+    method: unknown
+    evidence: no authorship recorded
+  llms/amazon-gamelift-llms.txt:
+    method: unknown
+    evidence: no authorship recorded
+  mcp/amazon-gamelift-mcp.yml:
+    method: derived
+    evidence: declared in the artifact
   openapi/amazon-gamelift-amazon-gamelift-api-openapi.yml:
+    method: unknown
+    evidence: no authorship recorded
+  openapi/amazon-gamelift-applications-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
   openapi/amazon-gamelift-container-fleet-api-openapi.yml:
@@ -5022,6 +5210,21 @@ artifacts:
   openapi/amazon-gamelift-operations-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
+  openapi/amazon-gamelift-streamgroups-api-openapi.yml:
+    method: unknown
+    evidence: no authorship recorded
+  openapi/amazon-gamelift-streamsessions-api-openapi.yml:
+    method: unknown
+    evidence: no authorship recorded
+  openapi/amazon-gamelift-streamurls-api-openapi.yml:
+    method: unknown
+    evidence: no authorship recorded
+  packages/amazon-gamelift-packages.yml:
+    method: searched
+    evidence: declared in the artifact
+  patterns/amazon-gamelift-patterns.yml:
+    method: derived
+    evidence: declared in the artifact
   plans/amazon-gamelift-plans-pricing.yml:
     method: searched
     evidence: declared in the artifact
@@ -5349,6 +5552,9 @@ artifacts:
   rules/amazon-gamelift-jsonschema-spectral-rules.yml:
     method: generated
     evidence: declared in the artifact
+  rules/amazon-gamelift-rules.yml:
+    method: generated
+    evidence: declared in the artifact
   rules/amazon-gamelift-spectral-rules.yml:
     method: generated
     evidence: declared in the artifact
@@ -5365,8 +5571,31 @@ artifacts:
     method: generated
     evidence: declared in the artifact
   smithy/gamelift-2015-10-01.json:
+    method: harvested
+    evidence: byte-identical to https://raw.githubusercontent.com/aws/api-models-aws/3cd98287b471c106254abd89279cc87308d38bfd/models/gamelift/service/2015-10-01/gamelift-2015-10-01.json
+      (sha256 b3db70b99722, fetched 2026-11-11T21:09:59+00:00)
+  smithy/gameliftstreams-2018-05-10.json:
+    method: harvested
+    evidence: byte-identical to https://raw.githubusercontent.com/aws/api-models-aws/3cd98287b471c106254abd89279cc87308d38bfd/models/gameliftstreams/service/2018-05-10/gameliftstreams-2018-05-10.json
+      (sha256 dd4a55510cc6, fetched 2026-11-11T21:10:00+00:00)
+  terms/amazon-gamelift-terms-of-service.yml:
+    method: harvested
+    evidence: declared in the artifact
+  vendors/amazon-gamelift-vendors.yml:
     method: unknown
     evidence: no authorship recorded
   vocabulary/amazon-gamelift-vocabulary.yaml:
+    method: unknown
+    evidence: no authorship recorded
+  vocabulary/amazon-gamelift-vocabulary.yml:
+    method: derived
+    evidence: declared in the artifact
+  well-known/amazon-gamelift-midway-auth-openid-configuration.json:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/amazon-gamelift-security.txt:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/amazon-gamelift-well-known.yml:
     method: unknown
     evidence: no authorship recorded

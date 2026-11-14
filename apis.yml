@@ -1,11 +1,13 @@
 aid: amazon-gamelift
+
 name: Amazon GameLift
-description: Amazon GameLift is a dedicated game server hosting solution that deploys, operates, and scales
-  cloud servers for multiplayer games. It provides low-latency, low-cost server infrastructure, eliminates
-  operational overhead, and allows you to focus on creating great gaming experiences. The service includes
-  FlexMatch for matchmaking, FleetIQ for optimized Spot Instance usage, and Realtime Servers for rapid
-  game server deployment.
+
+description: Amazon GameLift is a dedicated game server hosting solution that deploys, operates, and scales cloud servers for multiplayer games.
+  It provides low-latency, low-cost server infrastructure, eliminates operational overhead, and allows you to focus on creating great gaming experiences.
+  The service includes FlexMatch for matchmaking, FleetIQ for optimized Spot Instance usage, and Realtime Servers for rapid game server deployment.
+
 type: Index
+
 deliveryModel:
   model: saas
   open_source: false
@@ -18,6 +20,7 @@ deliveryModel:
   - pricing
   generated: '2026-08-28'
   method: derived
+
 accessModel:
   pricing: paid
   onboarding: unknown
@@ -30,9 +33,10 @@ accessModel:
   - plans
   - authentication
   - security
-  generated: '2026-11-06'
+  generated: '2026-11-13'
   method: derived
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/amazon-gamelift.png
+
 tags:
 - Amazon Web Services
 - Cloud Computing
@@ -51,70 +55,66 @@ tags_raw:
 - Matchmaking
 - FlexMatch
 - FleetIQ
+
 url: https://raw.githubusercontent.com/api-evangelist/amazon-gamelift/refs/heads/main/apis.yml
+
 created: '2026-03-16'
+
 modified: '2026-09-16'
+
 specificationVersion: '0.23'
-apis:
-- aid: amazon-gamelift:amazon-gamelift-amazon-gamelift-api
-  name: Amazon GameLift Amazon GameLift API
-  description: The Amazon GameLift API from Amazon GameLift — 104 operation(s) for amazon gamelift.
-  humanURL: https://aws.amazon.com/gamelift/
-  baseURL: https://gamelift.amazonaws.com
-  tags:
-  - Amazon GameLift
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-gamelift-amazon-gamelift-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/gamelift/latest/apireference/Welcome.html
-  - type: GettingStarted
-    url: https://aws.amazon.com/gamelift/getting-started/
-  - type: Pricing
-    url: https://aws.amazon.com/gamelift/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/gamelift/faq/
-  - type: APIReference
-    url: https://docs.aws.amazon.com/gamelift/latest/apireference/Welcome.html
-  - type: Authentication
-    url: https://docs.aws.amazon.com/gamelift/latest/apireference/CommonParameters.html
-  - type: JSONLD
-    url: json-ld/amazon-gamelift-context.jsonld
-- aid: amazon-gamelift:amazon-gamelift-container-fleet-api
-  name: Amazon GameLift Gamelift Container Fleet API
-  description: >-
-    The Gamelift Container Fleet API from Amazon GameLift — 5 operation(s) for gamelift container fleet.
-  humanURL: https://aws.amazon.com/gamelift/
-  baseURL: https://gamelift.amazonaws.com
-  tags:
-  - Gamelift Container Fleet
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-gamelift-container-fleet-api-openapi.yml
-- aid: amazon-gamelift:amazon-gamelift-container-group-definition-api
-  name: Amazon GameLift Gamelift Container Group Definition API
-  description: >-
-    The Gamelift Container Group Definition API from Amazon GameLift — 5 operation(s) for gamelift container
-    group definition.
-  humanURL: https://aws.amazon.com/gamelift/
-  baseURL: https://gamelift.amazonaws.com
-  tags:
-  - Gamelift Container Group Definition
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-gamelift-container-group-definition-api-openapi.yml
-- aid: amazon-gamelift:amazon-gamelift-operations-api
-  name: Amazon GameLift Gamelift Operations API
-  description: >-
-    The Gamelift Operations API from Amazon GameLift — 6 operation(s) for gamelift operations.
-  humanURL: https://aws.amazon.com/gamelift/
-  baseURL: https://gamelift.amazonaws.com
-  tags:
-  - Gamelift Operations
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-gamelift-operations-api-openapi.yml
+
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+
 common:
+- type: Spectral
+  url: rules/amazon-gamelift-spectral-rules.yml
+- type: Spectral
+  url: rules/amazon-gamelift-rules.yml
+- type: Spectral
+  url: rules/amazon-gamelift-jsonschema-spectral-rules.yml
+- type: Vocabulary
+  url: vocabulary/amazon-gamelift-vocabulary.yml
+- type: DataModel
+  url: data-model/amazon-gamelift-data-model.yml
+- type: CLI
+  url: cli/amazon-gamelift-cli.yml
+- type: ChangeLog
+  url: changelog/amazon-gamelift-changelog.yml
+- type: Idempotency
+  url: conventions/amazon-gamelift-conventions.yml
+- type: Conventions
+  url: conventions/amazon-gamelift-conventions.yml
+- type: Compliance
+  url: https://aws.amazon.com/compliance/
+- type: Lifecycle
+  url: lifecycle/amazon-gamelift-lifecycle.yml
+- type: ErrorCatalog
+  url: errors/amazon-gamelift-problem-types.yml
+- type: Conformance
+  url: conformance/amazon-gamelift-conformance.yml
+- type: LLMsTxt
+  url: llms/amazon-gamelift-llms.txt
+- type: SecurityTxt
+  url: well-known/amazon-gamelift-security.txt
+- type: WellKnown
+  url: well-known/amazon-gamelift-well-known.yml
+- type: Hosts
+  url: hosts/amazon-gamelift-hosts.yml
+- type: Vendors
+  url: vendors/amazon-gamelift-vendors.yml
+- type: Packages
+  url: packages/amazon-gamelift-packages.yml
+- type: SignUp
+  url: https://signin.aws.amazon.com/signup?request_type=builderId
+- type: Security
+  url: https://aws.amazon.com/security/?nc2=h_dsc_aa_sec
+- type: Newsroom
+  url: https://aws.amazon.com/media/?nc2=h_sol_ind_med
+- type: GettingStarted
+  url: https://developer.amazon.com/frustration-free-setup
 - type: RateLimits
   url: rate-limits/amazon-gamelift-rate-limits.yml
 - type: FinOps
@@ -179,7 +179,7 @@ common:
 - type: Portal
   url: https://aws.amazon.com/gamelift/
 - type: Documentation
-  url: https://docs.aws.amazon.com/gamelift/
+  url: https://docs.aws.amazon.com/gamelift/latest/developerguide/gamelift-intro.html
 - type: TermsOfService
   url: https://aws.amazon.com/service-terms/
 - type: PrivacyPolicy
@@ -205,43 +205,33 @@ common:
 - type: Features
   data:
   - name: Managed Game Server Hosting
-    description: Fully managed service to deploy, operate, and scale dedicated game servers with automatic
-      lifecycle management for game and player sessions.
+    description: Fully managed service to deploy, operate, and scale dedicated game servers with automatic lifecycle management for game and player
+      sessions.
   - name: FlexMatch Matchmaking
-    description: Customizable matchmaking service that connects up to 200 players into single game sessions
-      based on configurable matching rules.
+    description: Customizable matchmaking service that connects up to 200 players into single game sessions based on configurable matching rules.
   - name: FleetIQ Optimization
-    description: Optimizes use of low-cost Spot Instances for game hosting, improving viability and reducing
-      costs while maintaining performance.
+    description: Optimizes use of low-cost Spot Instances for game hosting, improving viability and reducing costs while maintaining performance.
   - name: Realtime Servers
-    description: Rapidly configurable game server framework with core Amazon GameLift infrastructure built
-      in for quick deployment.
+    description: Rapidly configurable game server framework with core Amazon GameLift infrastructure built in for quick deployment.
   - name: Auto Scaling
-    description: Automatically scales fleet capacity up to 9,000 servers per minute to balance player
-      demand and hosting costs.
+    description: Automatically scales fleet capacity up to 9,000 servers per minute to balance player demand and hosting costs.
   - name: Multi-Region Deployment
-    description: Deploy game servers across multiple AWS regions with global queues for optimal player
-      latency and resiliency.
+    description: Deploy game servers across multiple AWS regions with global queues for optimal player latency and resiliency.
   - name: Game Session Queues
-    description: Multi-fleet, multi-region queues that use FleetIQ algorithms to prioritize game session
-      placements based on latency, cost, and availability.
+    description: Multi-fleet, multi-region queues that use FleetIQ algorithms to prioritize game session placements based on latency, cost, and
+      availability.
   - name: VPC Peering
-    description: Create and manage VPC peering connections between GameLift hosting resources and other
-      AWS resources.
+    description: Create and manage VPC peering connections between GameLift hosting resources and other AWS resources.
   - name: Alias Management
-    description: Create fleet aliases to simplify game server transitions and updates without changing
-      client configurations.
+    description: Create fleet aliases to simplify game server transitions and updates without changing client configurations.
 - type: UseCases
   data:
   - name: Multiplayer Game Launches
-    description: Deploy and scale game servers for launch day without uncertainty about player demand
-      using predictive autoscaling.
+    description: Deploy and scale game servers for launch day without uncertainty about player demand using predictive autoscaling.
   - name: Session-Based Multiplayer
-    description: Host dedicated game servers for real-time multiplayer games with low latency and high
-      performance.
+    description: Host dedicated game servers for real-time multiplayer games with low latency and high performance.
   - name: Player Matchmaking
-    description: Use FlexMatch to create fair, customizable matchmaking for players based on skill level,
-      region, and other criteria.
+    description: Use FlexMatch to create fair, customizable matchmaking for players based on skill level, region, and other criteria.
   - name: Cost-Optimized Hosting
     description: Leverage FleetIQ with Spot Instances to reduce game hosting costs while maintaining reliability.
   - name: Global Game Distribution
@@ -268,6 +258,203 @@ common:
     description: Provision and manage GameLift resources using infrastructure-as-code templates.
 - type: Integrations
   url: https://aws.amazon.com/marketplace
+- type: UsageTerms
+  url: terms/amazon-gamelift-terms-of-service.yml
+- type: Attestations
+  url: compliance/amazon-gamelift-compliance.yml
+
+apis:
+- aid: amazon-gamelift:amazon-gamelift-amazon-gamelift-api
+  name: Amazon GameLift Amazon GameLift API
+  description: The Amazon GameLift API from Amazon GameLift — 104 operation(s) for amazon gamelift.
+  humanURL: https://aws.amazon.com/gamelift/
+  baseURL: https://gamelift.amazonaws.com
+  tags:
+  - Amazon GameLift
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-gamelift-amazon-gamelift-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/gamelift/latest/apireference/Welcome.html
+  - type: GettingStarted
+    url: https://aws.amazon.com/gamelift/getting-started/
+  - type: Pricing
+    url: https://aws.amazon.com/gamelift/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/gamelift/faq/
+  - type: APIReference
+    url: https://docs.aws.amazon.com/gamelift/latest/apireference/Welcome.html
+  - type: Authentication
+    url: https://docs.aws.amazon.com/gamelift/latest/apireference/CommonParameters.html
+  - type: JSONLD
+    url: json-ld/amazon-gamelift-context.jsonld
+  - type: JSONSchema
+    url: json-schema/amazon-gamelift-create-fleet-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-gamelift-describe-ec2-instance-limits-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-gamelift-create-matchmaking-configuration-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-gamelift-update-matchmaking-configuration-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-gamelift-create-game-server-group-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-gamelift-create-game-session-input-schema.json
+- aid: amazon-gamelift:amazon-gamelift-container-fleet-api
+  name: Amazon GameLift Gamelift Container Fleet API
+  description: The Gamelift Container Fleet API from Amazon GameLift — 5 operation(s) for gamelift container fleet.
+  humanURL: https://aws.amazon.com/gamelift/
+  baseURL: https://gamelift.amazonaws.com
+  tags:
+  - Gamelift Container Fleet
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-gamelift-container-fleet-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-gamelift-create-container-fleet-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-gamelift-update-container-fleet-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-gamelift-list-container-fleets-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-gamelift-list-container-fleets-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-gamelift-describe-container-fleet-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-gamelift-delete-container-fleet-input-schema.json
+- aid: amazon-gamelift:amazon-gamelift-container-group-definition-api
+  name: Amazon GameLift Gamelift Container Group Definition API
+  description: The Gamelift Container Group Definition API from Amazon GameLift — 5 operation(s) for gamelift container group definition.
+  humanURL: https://aws.amazon.com/gamelift/
+  baseURL: https://gamelift.amazonaws.com
+  tags:
+  - Gamelift Container Group Definition
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-gamelift-container-group-definition-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-gamelift-create-container-group-definition-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-gamelift-update-container-group-definition-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-gamelift-list-container-group-definitions-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-gamelift-list-container-group-definitions-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-gamelift-delete-container-group-definition-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-gamelift-describe-container-group-definition-input-schema.json
+- aid: amazon-gamelift:amazon-gamelift-operations-api
+  name: Amazon GameLift Gamelift Operations API
+  description: The Gamelift Operations API from Amazon GameLift — 6 operation(s) for gamelift operations.
+  humanURL: https://aws.amazon.com/gamelift/
+  baseURL: https://gamelift.amazonaws.com
+  tags:
+  - Gamelift Operations
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-gamelift-operations-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-gamelift-describe-container-group-port-mappings-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-gamelift-describe-container-group-port-mappings-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-gamelift-create-stream-session-connection-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-gamelift-export-stream-session-files-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-gamelift-revoke-stream-url-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-gamelift-terminate-game-session-input-schema.json
+- aid: amazon-gamelift:amazon-gamelift-applications-api
+  name: Amazon GameLift Gamelift Applications API
+  description: The Gamelift Applications API from Amazon GameLift — 2 operation(s) for gamelift applications.
+  humanURL: https://aws.amazon.com/gamelift/
+  baseURL: https://gamelift.amazonaws.com
+  tags:
+  - Gamelift Applications
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-gamelift-applications-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-gamelift-get-application-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-gamelift-update-application-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-gamelift-create-application-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-gamelift-create-application-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-gamelift-update-application-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-gamelift-list-applications-input-schema.json
+- aid: amazon-gamelift:amazon-gamelift-streamgroups-api
+  name: Amazon GameLift Gamelift Streamgroups API
+  description: The Gamelift Streamgroups API from Amazon GameLift — 2 operation(s) for gamelift streamgroups.
+  humanURL: https://aws.amazon.com/gamelift/
+  baseURL: https://gamelift.amazonaws.com
+  tags:
+  - Gamelift Streamgroups
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-gamelift-streamgroups-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-gamelift-create-stream-group-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-gamelift-get-stream-group-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-gamelift-update-stream-group-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-gamelift-create-stream-group-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-gamelift-update-stream-group-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-gamelift-list-stream-groups-output-schema.json
+- aid: amazon-gamelift:amazon-gamelift-streamsessions-api
+  name: Amazon GameLift Gamelift Streamsessions API
+  description: The Gamelift Streamsessions API from Amazon GameLift — 3 operation(s) for gamelift streamsessions.
+  humanURL: https://aws.amazon.com/gamelift/
+  baseURL: https://gamelift.amazonaws.com
+  tags:
+  - Gamelift Streamsessions
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-gamelift-streamsessions-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-gamelift-get-stream-session-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-gamelift-start-stream-session-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-gamelift-start-stream-session-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-gamelift-list-stream-sessions-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-gamelift-list-stream-sessions-by-account-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-gamelift-get-stream-session-input-schema.json
+- aid: amazon-gamelift:amazon-gamelift-streamurls-api
+  name: Amazon GameLift Gamelift Streamurls API
+  description: The Gamelift Streamurls API from Amazon GameLift — 3 operation(s) for gamelift streamurls.
+  humanURL: https://aws.amazon.com/gamelift/
+  baseURL: https://gamelift.amazonaws.com
+  tags:
+  - Gamelift Streamurls
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-gamelift-streamurls-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-gamelift-get-stream-url-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-gamelift-create-stream-url-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-gamelift-create-stream-url-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-gamelift-list-stream-urls-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-gamelift-get-stream-url-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-gamelift-list-stream-urls-output-schema.json
+
 integrations:
 - name: Agent Mode
 - name: Sign in
@@ -277,8 +464,12 @@ integrations:
 - name: Why AWS Marketplace?
 - name: Get started in AWS Marketplace
 - name: Manage Your Account
-maintainers:
-- FN: Kin Lane
-  email: kin@apievangelist.com
+
 x-parent: amazon-web-services
+
 x-relationship: product
+x-enrichment:
+  date: '2026-11-11'
+  status: enriched
+  artifacts_added: 8
+  pass: local-v6
